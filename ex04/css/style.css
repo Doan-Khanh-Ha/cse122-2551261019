@@ -34,3 +34,33 @@ body {
     line-height: 1.7;
     font-size: 17px;
 }
+
+.bai-viet p::first-letter {
+    float: left;
+    color: #C62828;
+    font-size: 3rem;
+    font-weight: bold;
+    line-height: 0.85;
+    padding: 0.1rem 0.35rem 0 0;
+}
+
+.phu-de {
+    background: #1565C0;
+    color: white;
+    text-align: right;
+    padding: 6px 10px;
+}
+
+@media (max-width: 600px) {
+    body {
+        margin: 16px;
+    }
+
+    .bai-viet h1 {
+        font-size: 22px;
+    }
+
+    .bai-viet p {
+        font-size: 16px;
+    }
+}
