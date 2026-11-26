@@ -1,0 +1,36 @@
+body {
+    font-family: "Times New Roman", Times, serif;
+    margin: 24px;
+}
+
+.bai-viet {
+    max-width: 779px;
+    margin: 0 auto;
+}
+
+.bai-viet h1 {
+    text-transform: uppercase;
+    text-align: center;
+    color: #1565C0;
+    font-size: 26px;
+    margin: 0 0 16px;
+}
+
+.bai-viet h1 span {
+    display: block;
+    font-size: 0.7em;
+}
+
+.anh-banner {
+    display: block;
+    width: 100%;
+    height: 240px;
+    border-radius: 8px;
+    margin: 16px 0;
+}
+
+.bai-viet p {
+    text-align: justify;
+    line-height: 1.7;
+    font-size: 17px;
+}
