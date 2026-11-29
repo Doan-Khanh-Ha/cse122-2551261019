@@ -1,0 +1,39 @@
+body {
+  max-width: 800px;
+  margin: 24px auto;
+  padding: 0 16px;
+}
+h1 {
+  color: #C2185B;
+  font-size: 26px;
+  text-align: center;
+  margin: 0 0 22px;
+}
+
+.bo-cuc-2-cot {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 24px;
+}
+
+.cot-trai img {
+  display: block;
+  width: 266px;
+  height: 320px;
+  max-width: 100%;
+}
+
+.nhan-muc {
+  background: #FFC0CB;
+  font-size: 16px;
+  font-weight: bold;
+  display: inline-block;
+  padding: 4px 10px;
+  font: bold;
+}
+
+.ds-vuong,
+.ds-tron {
+  line-height: 1.9;
+  margin: 8px 0 16px;
+}
