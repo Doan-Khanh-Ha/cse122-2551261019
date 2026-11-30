@@ -37,3 +37,31 @@ h1 {
   line-height: 1.9;
   margin: 8px 0 16px;
 }
+
+.ds-vuong {list-style-type: square; }
+.ds-tron  {list-style-type: circle; }
+
+.ban-quyen {
+  text-align: center;
+}
+
+.ban-quyen a {
+  color: #0000EE;
+  text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+  body {
+    margin: 16px auto;
+  }
+
+  .bo-cuc-2-cot {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 16px;
+  }
+
+  .cot-trai {
+    display: flex;
+    justify-content: center;
+  }
+}
