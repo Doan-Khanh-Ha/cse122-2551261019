@@ -40,3 +40,34 @@ thead th {
     text-align: left;
     padding: 9px 12px;
 }
+
+th:first-child, td:first-child {
+    width: 60px;
+    text-align: center;
+}
+
+
+tbody td {
+    padding: 9px 12px;
+    border-bottom: 1px solid #E0D6C2;
+}
+
+tbody tr:nth-child( odd)  { background: #FFFFFF; }
+tbody tr:nth-child( even) { background: #FDF8EF; }
+
+th.stt, td.stt {
+    width: 60px;
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    body {
+        margin: 16px auto;
+        padding: 0 12px;
+    }
+
+    .bo-cuc {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 16px;
+    }
+}
