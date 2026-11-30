@@ -1,0 +1,42 @@
+body {
+    background: #FAF3E0;
+    margin: 24px auto;
+    padding: 0 16px;
+    max-width: 800px;
+}
+
+h1 {
+    color: #E65100;
+    font-size: 26px;
+    text-align: center;
+    margin: 0 0 22px;
+}
+
+.bo-cuc {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 24px;
+    align-items: center;
+}
+
+.bo-cuc img {
+    width: 200px;
+    height: auto;
+    max-width: 100%;
+    display: block;
+}
+
+table {
+    width: 100%;
+    background: #FFFFFF;
+    border-collapse: collapse;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+
+thead th {
+    background: #E65100;
+    color: #FFFFFF;
+    font-weight: bold;
+    text-align: left;
+    padding: 9px 12px;
+}
