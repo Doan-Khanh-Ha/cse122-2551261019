@@ -1,0 +1,57 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+  font-family: Georgia, "Times New Roman", serif;
+  background: #ffffff;
+}
+.bai-viet {
+  width: 1000px;
+  max-width: 100%;
+  margin: 0 auto;
+  padding: 0 20px;
+  grid-template-columns: 220px,1fr; gap :24px;
+}
+.cot-trai {
+  float: left;
+}
+h1 {
+  color: #C2185B;
+  font-size: 26px;
+  text-align: center;
+  margin: 0 0 22px;
+}
+p {
+  background: #FFC0CB;
+  color: #000000;
+  font-weight: bold;
+  display: inline-block;
+  padding: 4px 10px;
+  font-size: 16px;
+  margin: 0 auto;
+}
+.vuong {
+  line-height: 1.9;
+  list-style: square;
+}
+.tron {
+  line-height: 1.9;
+  list-style: circle;
+}
+h2 {
+  color: #0000ee;
+  text-decoration: underline;
+  text-align: center;
+  font-weight: normal;
+  font-size: 20px;
+}
+img {
+  max-height: 280px;
+}
+
