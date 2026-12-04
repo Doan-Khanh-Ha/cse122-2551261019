@@ -53,3 +53,45 @@ h2 {
     color: #C8102E;
     font-size: 1rem;
 }
+
+aside {
+    float: right;
+    margin: 0 0 10px 12px
+}
+
+aside img {
+    width: 190px;
+    height: auto;
+    display: block;
+}
+
+@media (max-width: 900px) {
+    body {
+        padding: 16px 12px;
+    }
+
+    .khung-km {
+        box-sizing: border-box;
+        width: 100%;
+        height: auto;
+    }
+
+    .than-trang {
+        grid-template-columns: minmax(0, 1fr);
+        gap: 16px;
+        padding: 18px;
+    }
+
+    .cot-trai {
+        margin-top: 0;
+    }
+
+    .vach {
+        height: 1px;
+    }
+
+    aside img {
+        max-width: 100%;
+        height: auto;
+    }
+}
