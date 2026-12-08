@@ -1,0 +1,77 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 24px;
+    background: #f1f5f9;
+    color: #334155;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.the-form {
+    max-width: 660px;        
+    margin: 0 auto;    
+    background: #ffffff;
+    border-radius: 12px;
+    overflow: hidden;  
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+}
+
+.the-form header {
+    background: #0f766e;
+    color: #ffffff;
+    padding: 20px 26px;
+}
+
+.the-form header h1 {
+    margin: 0 0 6px;
+    font-size: 26px;
+}
+
+.the-form header p {
+    margin: 0;
+    font-size: 15px;
+}
+
+form {
+    padding: 24px 26px;
+}
+
+.dong-2-cot {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+}
+
+.nhom {
+    margin-bottom: 16px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+input[type="text"], input[type="email"], input[type="tel"], select, textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-size: 15px;
+    font-family: inherit;
+}
+
+textarea {
+    resize: vertical; 
+}
+
+.dong-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 20px;
+}
