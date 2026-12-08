@@ -75,3 +75,57 @@ textarea {
     gap: 10px;
     margin-bottom: 20px;
 }
+
+.dong-checkbox label {
+    display: inline;
+    margin: 0;
+    font-weight: normal;
+}
+
+.nhom-nut {
+  display: flex;
+  gap: 12px;
+}
+
+button {
+    padding: 11px 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.nut-gui {
+    background: #0f766e;
+    color: #ffffff;
+}
+
+.nut-reset {
+    background: #e2e8f0;
+    color: #334155;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+@media (max-width: 600px) {
+    .dong-2-cot {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .the-form header,
+    form {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .nhom-nut {
+        flex-direction: column;
+    }
+
+    button {
+        width: 100%;
+    }
+}
