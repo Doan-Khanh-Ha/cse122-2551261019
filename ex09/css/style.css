@@ -76,3 +76,63 @@ body {
 .cot-phai {
     padding: 30px 32px;
 }
+
+.cot-phai section {
+    margin-bottom: 20px;
+}
+
+.cot-phai h3 {
+    color: #1565C0;
+    font-size: 18px;
+    padding-bottom: 6px;
+    margin-bottom: 10px;
+    border-bottom: 2px solid #e3ebf5;
+}
+
+.cot-phai p {
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.ky-nang {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.ky-nang li {
+    background: #e3f0fd;
+    color: #1565C0;
+    font-size: 13px;
+    padding: 6px 14px;
+    border-radius: 999px;
+}
+
+.lien-ket a {
+    color: #1565C0;
+    font-size: 14px;
+}
+
+@media (max-width: 900px) {
+    .the-cv {
+        grid-template-columns: 240px 1fr;
+    }
+    .cot-phai {
+        padding: 24px;
+    }
+}
+
+
+@media (max-width: 640px) {
+    .the-cv {
+        grid-template-columns: 1fr;
+    }
+    .cot-trai {
+        padding: 24px 20px;
+    }
+    .lien-he {
+        max-width: 260px;
+        margin: 0 auto;
+    }
+}
