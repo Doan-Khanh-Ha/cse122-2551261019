@@ -12,5 +12,29 @@
     <script src="js/script.js" defer></script>
   </head>
   <body>
-</body>
+    <main class="page">
+      <article class="clock-widget">
+        <h1 class="sr-only">Đồng hồ số điện tử thời gian thực</h1>
+        <div
+          class="clock-panel"
+          id="clock-panel"
+          role="timer"
+          aria-label="Đồng hồ thời gian thực: 00:00:00"
+        >
+          <img id="hour-tens" class="digit" src="images/00.gif" alt="" width="32" height="42">
+          <img id="hour-ones" class="digit" src="images/00.gif" alt="" width="32" height="42">
+          <img class="colon" src="images/haicham.gif" alt="" aria-hidden="true" width="32" height="42">
+          <img id="minute-tens" class="digit" src="images/00.gif" alt="" width="32" height="42">
+          <img id="minute-ones" class="digit" src="images/00.gif" alt="" width="32" height="42">
+          <img class="colon" src="images/haicham.gif" alt="" aria-hidden="true" width="32" height="42">
+          <img id="second-tens" class="digit" src="images/00.gif" alt="" width="32" height="42">
+          <img id="second-ones" class="digit" src="images/00.gif" alt="" width="32" height="42">
+        </div>
+
+        <div class="greeting-box">
+          <p class="greeting" id="greeting" aria-live="polite">Chào buổi sáng!</p>
+        </div>
+      </article>
+    </main>
+  </body>
 </html>
