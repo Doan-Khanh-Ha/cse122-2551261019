@@ -77,3 +77,66 @@ body {
   height: 42px;
   image-rendering: pixelated;
 }
+
+.colon {
+  animation: blink-colon 1s steps(2, start) infinite;
+}
+
+@keyframes blink-colon {
+  0%,
+  49% {
+    opacity: 1;
+  }
+  50%,
+  100% {
+    opacity: 0.25;
+  }
+}
+
+.greeting-box {
+  padding: 14px 36px;
+  border: 1px solid var(--border-widget);
+  border-radius: 12px;
+  background: var(--greeting-bg);
+  box-shadow: var(--shadow-widget);
+  text-align: center;
+}
+
+.greeting {
+  margin: 0;
+  color: var(--color-red);
+  font-size: 32px;
+  font-weight: 500;
+  line-height: 1.25;
+}
+
+@media (max-width: 480px) {
+  body {
+    padding: 20px 12px;
+  }
+
+  .clock-panel {
+    padding: 18px 14px;
+    gap: 5px;
+  }
+
+  .clock-panel img {
+    width: 24px;
+    height: auto;
+  }
+
+  .greeting-box {
+    width: 100%;
+    padding: 12px 20px;
+  }
+
+  .greeting {
+    font-size: 24px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .colon {
+    animation: none;
+  }
+}
